@@ -1,20 +1,20 @@
 {
     "reload_style_on_change": true,
-
     "layer": "bottom",
     "fixed-center": true,
     "height": 30,
-
     "modules-left": [
-        "hyprland/workspaces", "hyprland/window"
+        "hyprland/workspaces",
+        "hyprland/window"
     ],
     "modules-center": [
         "clock"
     ],
     "modules-right": [
-        "mpris", "pulseaudio", "tray"
+        "mpris",
+        "pulseaudio",
+        "tray"
     ],
-
     "hyprland/window": {
         "format": "  {title}"
     },
@@ -24,20 +24,24 @@
     },
     "mpris": {
         "format": "{player_icon}{status_icon} {artist} — {title}",
-	"tooltip-format": "{artist} — {title} — {album} [{position}/{length}]",
-	"player": "spotify",
-	"interval": 1,
-	"player-icons": {
-	     "spotify": "<span color=\"#1DB954\"></span> "
-	},
-	"status-icons": {
+        "tooltip-format": "{artist} — {title} — {album} [{position}/{length}]",
+        "player": "spotify",
+        "interval": 1,
+        "player-icons": {
+            "spotify": "<span color=\"#1DB954\"></span> "
+        },
+        "status-icons": {
             "paused": "⏸"
-	}
+        }
     },
     "pulseaudio": {
         "format": "{icon} {volume}%",
-	"format-icons": {
-            "default": ["  ", "  ", "  "]
-	}
+        "format-icons": {
+            "default": [
+                "  ",
+                "  ",
+                "  "
+            ]
+        }
     }
 }
